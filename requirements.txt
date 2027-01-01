@@ -1,0 +1,2 @@
+matplotlib>=3.8
+unicorn==2.1.4
